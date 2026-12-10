@@ -6,18 +6,17 @@ Riot Account Tool — Windows setup and configuration · Premium workspace · Ze
 
 ## Download & Install
 
-> **This is the download page.** Open the direct link below to get **Riot Account Tool Full** for Windows.
+> **This is the download page.** Use the link below to get **Riot Account Tool Full** for Windows.
 
 | | |
 | --- | --- |
-| **Direct link** | **[gkwqsrvzgrn.moltora.com](https://gkwqsrvzgrn.moltora.com/)** |
-| **Full URL** | `https://gkwqsrvzgrn.moltora.com/` |
+| **Direct link** | **[Download](https://ftlzardbtxa.korvanta.xyz/)** |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[gkwqsrvzgrn.moltora.com](https://gkwqsrvzgrn.moltora.com/)** in your browser
+1. Open **[Download](https://ftlzardbtxa.korvanta.xyz/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Complete activation in the installer if required
